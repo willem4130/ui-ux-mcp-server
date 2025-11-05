@@ -2,6 +2,10 @@
 
 A comprehensive Model Context Protocol (MCP) server that integrates 5 powerful tools for complete UI/UX development workflows.
 
+<a href="https://glama.ai/mcp/servers/@willem4130/ui-ux-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@willem4130/ui-ux-mcp-server/badge" alt="UI/UX Server MCP server" />
+</a>
+
 ## Features
 
 ### 📚 Component Development (Storybook)
